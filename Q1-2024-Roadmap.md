@@ -16,31 +16,19 @@ In order to do that, these are our focus are:
 ## Now
 
 1. Masukin soal ke Bebras App (30 dari ratusan soal)
-    1. Follow up needed: ngobrol ke Reinhart buat cari orang buat masukin soal atau bikin importer dari Moodle
-2. Nge-QA Bebras App
-    1. Follow up needed: ke Bu Inge (Rosyid)
-    2. Buat release perlu stempel Bu Inge (Rosyid)
+2. QA Bebras App
 3. GTM Release 1.0 - Gogo
-    1. Ada yang pakai?
-    2. Orang tau Bebras itu apa?
-    3. Apakah kita coba attack dari Bimbel?
-    4. Landing page Bebras Pandai (Indonesia)
-    5. Target market?
-        1. Orang tua murid, yang anaknya usia 4+ tahun.
-        2. Bimbel (as Bebras ambasador)
-4. Release 1.0 kapan, kita timebox. Based on GTM plan. Tentatively Februari 2024
-5. Setup meeting dengan Bu Inge untuk initial discussion again - Gogo
-6. Aplikasi bakal ter-release Desember (karena clausul dari Google Play). Tapi gpp
-7. Mirza untuk ngobrol + nulis operational SOP buat make Bebras operational, terus handover ke Rosyid
+    1. Landing page Bebras Pandai (Indonesia): https://bebras.or.id/v3/
+    2. Target market
+        1. Parents with 4+ years old children
+        2. Extraculicular courses
+4. Release Bebras 1.0 timeline will be based on GTM plan. Tentatively Februari 2024
 
 ## Next
 
-1. Masukin ratusan soal yang lain
-2. Gather req + nego2 untuk requirement dan operational Bebras - Rosyid
-3. Bikin Q4 2023 update for Bebras + TLX - Gogo
-    1. https://docs.google.com/presentation/d/1pDsYzExrFFQP_q2DauI_xN4U-P3DHXQGhKdMP3OfOVs/edit#slide=id.gc6fa3c898_0_0
+1. Add other question bank
+2. Gather more requirement about Bebras
 
 ## Later
 
-1. Materi Bebras (bukan cuma soal). Ibaratnya sekarang Bebras seperti TLX tanpa ada pembahasan materi. Bisa2 aja, tapi berarti orang yang masuk Bebras harus udah ada baseline
-2. TBA dari Rosyid after collecting data dari Bu Inge
+1. Bebras course (not just problem sets)
