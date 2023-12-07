@@ -30,9 +30,9 @@ To do that, our focus is:
 1. Add other question banks (2016 to 2023)
 2. Support more question types
 3. Personalized UI, depending on who is using the app
-  - children < 6 years old should always see "Si Cilik"
-  - Show the user's latest progress
-  - Show their statistics or score
+    1. children < 6 years old should always see "Si Cilik"
+    2. Show the user's latest progress
+    3. Show their statistics or score
 
 ## Later
 
