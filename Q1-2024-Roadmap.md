@@ -32,4 +32,4 @@ In order to do that, these are our focus are:
 ## Later
 
 1. Bebras course (not just problem sets)
-2. More interactive, gaming-like course. Inspirations: https://www.youtube.com/watch?v=t3dWA-RGi8g
+2. More interactive, gaming-like tasks. Inspirations: https://www.youtube.com/watch?v=t3dWA-RGi8g
