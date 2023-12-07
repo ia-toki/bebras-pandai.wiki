@@ -15,20 +15,21 @@ In order to do that, these are our focus are:
 
 ## Now
 
-1. Masukin soal ke Bebras App (30 dari ratusan soal)
+1. Add 2020 tasks to Bebras App (8 out of hundreds of tasks)
 2. QA Bebras App
-3. GTM Release 1.0 - Gogo
+3. GTM Release 1.0
     1. Landing page Bebras Pandai (Indonesia): https://bebras.or.id/v3/
     2. Target market
         1. Parents with 4+ years old children
         2. Extraculicular courses
-4. Release Bebras 1.0 timeline will be based on GTM plan. Tentatively Februari 2024
+4. Release Bebras 1.0 timeline will be based on GTM plan. Tentatively February 2024
 
 ## Next
 
-1. Add other question bank
-2. Gather more requirement about Bebras
+1. Add other question banks
+2. Gather more requirements about Bebras
 
 ## Later
 
 1. Bebras course (not just problem sets)
+2. More interactive, gaming-like course. Inspirations: https://www.youtube.com/watch?v=t3dWA-RGi8g
