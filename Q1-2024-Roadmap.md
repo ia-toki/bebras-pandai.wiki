@@ -15,9 +15,9 @@ To do that, our focus is:
 
 ## Now
 
-1. Build 4 categories
-2. Add 2020 tasks to Bebras App (8 out of hundreds of tasks)
-3. QA Bebras App
+1. Build 4 categories (Si Kecil, SD, SMP, SMA)
+2. Add 2020 tasks to Bebras App, 8 out of hundreds of tasks (2 Si Kecil, 2 SD, 2 SMP, 2 SMA)
+3. QA and Security Test Bebras App
 4. GTM Release 1.0
     1. Landing page Bebras Pandai (Indonesia): https://bebras.or.id/v3/
     2. Target market
